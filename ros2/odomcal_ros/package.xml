@@ -4,7 +4,7 @@
   <name>odomcal_ros</name>
   <version>0.1.0</version>
   <description>ROS 2 node that integrates differential-drive joint states with calibrated wheel radii and track width.</description>
-  <maintainer email="dev@aimanhazim.com">Aiman Hazim</maintainer>
+  <maintainer email="277709120+a-haz@users.noreply.github.com">Aiman Hazim</maintainer>
   <license>UNLICENSED</license>
 
   <buildtool_depend>ament_cmake</buildtool_depend>
